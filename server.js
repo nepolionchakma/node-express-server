@@ -23,7 +23,7 @@ app.get("/api/username", async (req, res) => {
       "http://127.0.0.1:8200/v1/username/data/user",
       {
         headers: {
-          "X-Vault-Token": "s.FFBUjmzUZgG60XJGTK5isV3w",
+          "X-Vault-Token": "token",
         },
       }
     );
